@@ -24,7 +24,7 @@ root = get_base() / target
 (root / "app").mkdir(parents=True, exist_ok=True)
 flag = root / "restart.flag"
 if not flag.exists():
-    flag.write_text("", encoding="utf-8")
+    flag.write_text("", encoding="utf-16")
 
 venv_dir = root / ".venv"
 if venv_dir.exists():
