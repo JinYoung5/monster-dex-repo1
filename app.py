@@ -13,7 +13,7 @@ BASE_DIR = pathlib.Path(__file__).parent
 
 def load_monsters():
     path = BASE_DIR / "data" / "monsters.yaml"
-    return yaml.safe_load(path.read_text(encoding="utf-8"))
+    return yaml.safe_load(path.read_text(encoding="utf-16"))
 
 
 @app.route("/")
