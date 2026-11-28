@@ -12,7 +12,7 @@ def get_base():
     if base != "":
         return pathlib.Path(base)
     if os.name == "nt":
-        return pathlib.Path("C:/monster")
+        return pathlib.Path("D:/monster")
     return pathlib.Path("/Users/Shared/monster")
 
 
